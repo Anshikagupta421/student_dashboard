@@ -1,0 +1,30 @@
+{
+  "students": {
+    "raw_rows": 123,
+    "duplicates_removed": 3,
+    "missing_imputed": 3,
+    "clean_rows": 120
+  },
+  "marks": {
+    "raw_rows": 725,
+    "duplicates_removed": 4,
+    "orphans_quarantined": 1,
+    "missing_imputed": 3,
+    "invalid_values_repaired": 4,
+    "clean_rows": 720
+  },
+  "attendance": {
+    "raw_rows": 122,
+    "duplicates_removed": 2,
+    "orphans_quarantined": 0,
+    "missing_imputed": 2,
+    "invalid_values_repaired": 3,
+    "clean_rows": 120
+  },
+  "total_issues_logged": 25,
+  "performance_summary_rows": 120,
+  "pass_count": 97,
+  "fail_count": 23,
+  "toppers_count": 28,
+  "low_attendance_count": 37
+}

@@ -1,0 +1,721 @@
+student_id,subject_name,marks_obtained,maximum_marks,exam_status,data_quality_flag,subject_percentage,subject_pass_status
+STU1001,Data Structures & Algorithms,97,100,Present,Clean,97.0,Pass
+STU1001,Database Management Systems,92,100,Present,Clean,92.0,Pass
+STU1001,Linear Algebra & Statistics,92,100,Present,Clean,92.0,Pass
+STU1001,Machine Learning,97,100,Present,Clean,97.0,Pass
+STU1001,Operating Systems,96,100,Present,Clean,96.0,Pass
+STU1001,Python Programming,100,100,Present,Clean,100.0,Pass
+STU1002,Data Structures & Algorithms,75,100,Present,Clean,75.0,Pass
+STU1002,Database Management Systems,90,100,Present,Clean,90.0,Pass
+STU1002,Linear Algebra & Statistics,69,100,Present,Imputed (Missing Marks),69.0,Pass
+STU1002,Machine Learning,82,100,Present,Clean,82.0,Pass
+STU1002,Operating Systems,96,100,Present,Clean,96.0,Pass
+STU1002,Python Programming,96,100,Present,Clean,96.0,Pass
+STU1003,Data Structures & Algorithms,70,100,Present,Clean,70.0,Pass
+STU1003,Database Management Systems,70,100,Present,Clean,70.0,Pass
+STU1003,Linear Algebra & Statistics,71,100,Present,Clean,71.0,Pass
+STU1003,Machine Learning,72,100,Present,Clean,72.0,Pass
+STU1003,Operating Systems,73,100,Present,Clean,73.0,Pass
+STU1003,Python Programming,81,100,Present,Clean,81.0,Pass
+STU1004,Data Structures & Algorithms,20,100,Present,Clean,20.0,Fail
+STU1004,Database Management Systems,14,100,Present,Clean,14.0,Fail
+STU1004,Linear Algebra & Statistics,12,100,Present,Clean,12.0,Fail
+STU1004,Machine Learning,23,100,Present,Clean,23.0,Fail
+STU1004,Operating Systems,12,100,Present,Clean,12.0,Fail
+STU1004,Python Programming,20,100,Present,Clean,20.0,Fail
+STU1005,Data Structures & Algorithms,53,100,Present,Clean,53.0,Pass
+STU1005,Database Management Systems,74,100,Present,Repaired (Out-of-Range Marks),74.0,Pass
+STU1005,Linear Algebra & Statistics,70,100,Present,Clean,70.0,Pass
+STU1005,Machine Learning,73,100,Present,Clean,73.0,Pass
+STU1005,Operating Systems,70,100,Present,Clean,70.0,Pass
+STU1005,Python Programming,67,100,Present,Clean,67.0,Pass
+STU1006,Data Structures & Algorithms,34,100,Present,Clean,34.0,Fail
+STU1006,Database Management Systems,46,100,Present,Clean,46.0,Pass
+STU1006,Linear Algebra & Statistics,39,100,Present,Clean,39.0,Fail
+STU1006,Machine Learning,45,100,Present,Clean,45.0,Pass
+STU1006,Operating Systems,45,100,Present,Clean,45.0,Pass
+STU1006,Python Programming,50,100,Present,Clean,50.0,Pass
+STU1007,Data Structures & Algorithms,75,100,Present,Clean,75.0,Pass
+STU1007,Database Management Systems,92,100,Present,Clean,92.0,Pass
+STU1007,Linear Algebra & Statistics,80,100,Present,Clean,80.0,Pass
+STU1007,Machine Learning,87,100,Present,Clean,87.0,Pass
+STU1007,Operating Systems,83,100,Present,Clean,83.0,Pass
+STU1007,Python Programming,100,100,Present,Clean,100.0,Pass
+STU1008,Data Structures & Algorithms,49,100,Present,Clean,49.0,Pass
+STU1008,Database Management Systems,48,100,Present,Clean,48.0,Pass
+STU1008,Linear Algebra & Statistics,41,100,Present,Clean,41.0,Pass
+STU1008,Machine Learning,40,100,Present,Clean,40.0,Pass
+STU1008,Operating Systems,54,100,Present,Clean,54.0,Pass
+STU1008,Python Programming,55,100,Present,Clean,55.0,Pass
+STU1009,Data Structures & Algorithms,64,100,Present,Clean,64.0,Pass
+STU1009,Database Management Systems,59,100,Present,Clean,59.0,Pass
+STU1009,Linear Algebra & Statistics,71,100,Present,Clean,71.0,Pass
+STU1009,Machine Learning,51,100,Present,Clean,51.0,Pass
+STU1009,Operating Systems,54,100,Present,Clean,54.0,Pass
+STU1009,Python Programming,64,100,Present,Clean,64.0,Pass
+STU1010,Data Structures & Algorithms,82,100,Present,Clean,82.0,Pass
+STU1010,Database Management Systems,80,100,Present,Clean,80.0,Pass
+STU1010,Linear Algebra & Statistics,84,100,Present,Clean,84.0,Pass
+STU1010,Machine Learning,87,100,Present,Clean,87.0,Pass
+STU1010,Operating Systems,84,100,Present,Clean,84.0,Pass
+STU1010,Python Programming,100,100,Present,Clean,100.0,Pass
+STU1011,Data Structures & Algorithms,61,100,Present,Clean,61.0,Pass
+STU1011,Database Management Systems,71,100,Present,Clean,71.0,Pass
+STU1011,Linear Algebra & Statistics,54,100,Present,Clean,54.0,Pass
+STU1011,Machine Learning,67,100,Present,Clean,67.0,Pass
+STU1011,Operating Systems,75,100,Present,Clean,75.0,Pass
+STU1011,Python Programming,79,100,Present,Clean,79.0,Pass
+STU1012,Data Structures & Algorithms,80,100,Present,Clean,80.0,Pass
+STU1012,Database Management Systems,74,100,Present,Clean,74.0,Pass
+STU1012,Linear Algebra & Statistics,68,100,Present,Clean,68.0,Pass
+STU1012,Machine Learning,67,100,Present,Clean,67.0,Pass
+STU1012,Operating Systems,72,100,Present,Clean,72.0,Pass
+STU1012,Python Programming,87,100,Present,Clean,87.0,Pass
+STU1013,Data Structures & Algorithms,77,100,Present,Clean,77.0,Pass
+STU1013,Database Management Systems,95,100,Present,Clean,95.0,Pass
+STU1013,Linear Algebra & Statistics,75,100,Present,Clean,75.0,Pass
+STU1013,Machine Learning,89,100,Present,Clean,89.0,Pass
+STU1013,Operating Systems,84,100,Present,Clean,84.0,Pass
+STU1013,Python Programming,89,100,Present,Clean,89.0,Pass
+STU1014,Data Structures & Algorithms,94,100,Present,Clean,94.0,Pass
+STU1014,Database Management Systems,96,100,Present,Clean,96.0,Pass
+STU1014,Linear Algebra & Statistics,96,100,Present,Clean,96.0,Pass
+STU1014,Machine Learning,100,100,Present,Clean,100.0,Pass
+STU1014,Operating Systems,100,100,Present,Clean,100.0,Pass
+STU1014,Python Programming,100,100,Present,Clean,100.0,Pass
+STU1015,Data Structures & Algorithms,93,100,Present,Clean,93.0,Pass
+STU1015,Database Management Systems,74,100,Present,Imputed (Missing Marks),74.0,Pass
+STU1015,Linear Algebra & Statistics,100,100,Present,Clean,100.0,Pass
+STU1015,Machine Learning,86,100,Present,Clean,86.0,Pass
+STU1015,Operating Systems,97,100,Present,Clean,97.0,Pass
+STU1015,Python Programming,100,100,Present,Clean,100.0,Pass
+STU1016,Data Structures & Algorithms,36,100,Present,Clean,36.0,Fail
+STU1016,Database Management Systems,40,100,Present,Clean,40.0,Pass
+STU1016,Linear Algebra & Statistics,40,100,Present,Clean,40.0,Pass
+STU1016,Machine Learning,28,100,Present,Clean,28.0,Fail
+STU1016,Operating Systems,39,100,Present,Clean,39.0,Fail
+STU1016,Python Programming,34,100,Present,Clean,34.0,Fail
+STU1017,Data Structures & Algorithms,71,100,Present,Clean,71.0,Pass
+STU1017,Database Management Systems,78,100,Present,Clean,78.0,Pass
+STU1017,Linear Algebra & Statistics,75,100,Present,Clean,75.0,Pass
+STU1017,Machine Learning,92,100,Present,Clean,92.0,Pass
+STU1017,Operating Systems,97,100,Present,Clean,97.0,Pass
+STU1017,Python Programming,89,100,Present,Clean,89.0,Pass
+STU1018,Data Structures & Algorithms,75,100,Present,Clean,75.0,Pass
+STU1018,Database Management Systems,74,100,Present,Clean,74.0,Pass
+STU1018,Linear Algebra & Statistics,70,100,Present,Clean,70.0,Pass
+STU1018,Machine Learning,55,100,Present,Clean,55.0,Pass
+STU1018,Operating Systems,80,100,Present,Clean,80.0,Pass
+STU1018,Python Programming,96,100,Present,Clean,96.0,Pass
+STU1019,Data Structures & Algorithms,69,100,Present,Clean,69.0,Pass
+STU1019,Database Management Systems,75,100,Present,Clean,75.0,Pass
+STU1019,Linear Algebra & Statistics,61,100,Present,Clean,61.0,Pass
+STU1019,Machine Learning,66,100,Present,Clean,66.0,Pass
+STU1019,Operating Systems,75,100,Present,Clean,75.0,Pass
+STU1019,Python Programming,74,100,Present,Clean,74.0,Pass
+STU1020,Data Structures & Algorithms,19,100,Present,Clean,19.0,Fail
+STU1020,Database Management Systems,26,100,Present,Clean,26.0,Fail
+STU1020,Linear Algebra & Statistics,33,100,Present,Clean,33.0,Fail
+STU1020,Machine Learning,32,100,Present,Clean,32.0,Fail
+STU1020,Operating Systems,28,100,Present,Clean,28.0,Fail
+STU1020,Python Programming,39,100,Present,Clean,39.0,Fail
+STU1021,Data Structures & Algorithms,54,100,Present,Clean,54.0,Pass
+STU1021,Database Management Systems,67,100,Present,Clean,67.0,Pass
+STU1021,Linear Algebra & Statistics,70,100,Present,Clean,70.0,Pass
+STU1021,Machine Learning,60,100,Present,Clean,60.0,Pass
+STU1021,Operating Systems,65,100,Present,Clean,65.0,Pass
+STU1021,Python Programming,75,100,Present,Clean,75.0,Pass
+STU1022,Data Structures & Algorithms,52,100,Present,Clean,52.0,Pass
+STU1022,Database Management Systems,53,100,Present,Clean,53.0,Pass
+STU1022,Linear Algebra & Statistics,52,100,Present,Clean,52.0,Pass
+STU1022,Machine Learning,44,100,Present,Clean,44.0,Pass
+STU1022,Operating Systems,57,100,Present,Clean,57.0,Pass
+STU1022,Python Programming,62,100,Present,Clean,62.0,Pass
+STU1023,Data Structures & Algorithms,90,100,Present,Clean,90.0,Pass
+STU1023,Database Management Systems,96,100,Present,Clean,96.0,Pass
+STU1023,Linear Algebra & Statistics,100,100,Present,Clean,100.0,Pass
+STU1023,Machine Learning,94,100,Present,Clean,94.0,Pass
+STU1023,Operating Systems,92,100,Present,Clean,92.0,Pass
+STU1023,Python Programming,99,100,Present,Clean,99.0,Pass
+STU1024,Data Structures & Algorithms,23,100,Present,Clean,23.0,Fail
+STU1024,Database Management Systems,21,100,Present,Clean,21.0,Fail
+STU1024,Linear Algebra & Statistics,22,100,Present,Clean,22.0,Fail
+STU1024,Machine Learning,14,100,Present,Clean,14.0,Fail
+STU1024,Operating Systems,21,100,Present,Clean,21.0,Fail
+STU1024,Python Programming,76,100,Present,Repaired (Out-of-Range Marks),76.0,Pass
+STU1025,Data Structures & Algorithms,56,100,Present,Clean,56.0,Pass
+STU1025,Database Management Systems,74,100,Present,Clean,74.0,Pass
+STU1025,Linear Algebra & Statistics,66,100,Present,Clean,66.0,Pass
+STU1025,Machine Learning,62,100,Present,Clean,62.0,Pass
+STU1025,Operating Systems,71,100,Present,Clean,71.0,Pass
+STU1025,Python Programming,74,100,Present,Clean,74.0,Pass
+STU1026,Data Structures & Algorithms,53,100,Present,Clean,53.0,Pass
+STU1026,Database Management Systems,64,100,Present,Clean,64.0,Pass
+STU1026,Linear Algebra & Statistics,36,100,Present,Clean,36.0,Fail
+STU1026,Machine Learning,61,100,Present,Clean,61.0,Pass
+STU1026,Operating Systems,48,100,Present,Clean,48.0,Pass
+STU1026,Python Programming,57,100,Present,Clean,57.0,Pass
+STU1027,Data Structures & Algorithms,71,100,Present,Clean,71.0,Pass
+STU1027,Database Management Systems,67,100,Present,Clean,67.0,Pass
+STU1027,Linear Algebra & Statistics,81,100,Present,Clean,81.0,Pass
+STU1027,Machine Learning,84,100,Present,Clean,84.0,Pass
+STU1027,Operating Systems,66,100,Present,Clean,66.0,Pass
+STU1027,Python Programming,71,100,Present,Clean,71.0,Pass
+STU1028,Data Structures & Algorithms,77,100,Present,Clean,77.0,Pass
+STU1028,Database Management Systems,74,100,Present,Clean,74.0,Pass
+STU1028,Linear Algebra & Statistics,74,100,Present,Clean,74.0,Pass
+STU1028,Machine Learning,65,100,Present,Clean,65.0,Pass
+STU1028,Operating Systems,65,100,Present,Clean,65.0,Pass
+STU1028,Python Programming,76,100,Present,Clean,76.0,Pass
+STU1029,Data Structures & Algorithms,81,100,Present,Clean,81.0,Pass
+STU1029,Database Management Systems,78,100,Present,Clean,78.0,Pass
+STU1029,Linear Algebra & Statistics,80,100,Present,Clean,80.0,Pass
+STU1029,Machine Learning,74,100,Present,Clean,74.0,Pass
+STU1029,Operating Systems,70,100,Present,Clean,70.0,Pass
+STU1029,Python Programming,87,100,Present,Clean,87.0,Pass
+STU1030,Data Structures & Algorithms,76,100,Present,Clean,76.0,Pass
+STU1030,Database Management Systems,93,100,Present,Clean,93.0,Pass
+STU1030,Linear Algebra & Statistics,90,100,Present,Clean,90.0,Pass
+STU1030,Machine Learning,77,100,Present,Clean,77.0,Pass
+STU1030,Operating Systems,90,100,Present,Clean,90.0,Pass
+STU1030,Python Programming,87,100,Present,Clean,87.0,Pass
+STU1031,Data Structures & Algorithms,86,100,Present,Clean,86.0,Pass
+STU1031,Database Management Systems,90,100,Present,Clean,90.0,Pass
+STU1031,Linear Algebra & Statistics,80,100,Present,Clean,80.0,Pass
+STU1031,Machine Learning,84,100,Present,Clean,84.0,Pass
+STU1031,Operating Systems,85,100,Present,Clean,85.0,Pass
+STU1031,Python Programming,86,100,Present,Clean,86.0,Pass
+STU1032,Data Structures & Algorithms,26,100,Present,Clean,26.0,Fail
+STU1032,Database Management Systems,60,100,Present,Clean,60.0,Pass
+STU1032,Linear Algebra & Statistics,37,100,Present,Clean,37.0,Fail
+STU1032,Machine Learning,50,100,Present,Clean,50.0,Pass
+STU1032,Operating Systems,41,100,Present,Clean,41.0,Pass
+STU1032,Python Programming,43,100,Present,Clean,43.0,Pass
+STU1033,Data Structures & Algorithms,55,100,Present,Clean,55.0,Pass
+STU1033,Database Management Systems,38,100,Present,Clean,38.0,Fail
+STU1033,Linear Algebra & Statistics,44,100,Present,Clean,44.0,Pass
+STU1033,Machine Learning,47,100,Present,Clean,47.0,Pass
+STU1033,Operating Systems,44,100,Present,Clean,44.0,Pass
+STU1033,Python Programming,54,100,Present,Clean,54.0,Pass
+STU1034,Data Structures & Algorithms,71,100,Present,Clean,71.0,Pass
+STU1034,Database Management Systems,75,100,Present,Clean,75.0,Pass
+STU1034,Linear Algebra & Statistics,84,100,Present,Clean,84.0,Pass
+STU1034,Machine Learning,75,100,Present,Clean,75.0,Pass
+STU1034,Operating Systems,70,100,Present,Clean,70.0,Pass
+STU1034,Python Programming,92,100,Present,Clean,92.0,Pass
+STU1035,Data Structures & Algorithms,68,100,Present,Clean,68.0,Pass
+STU1035,Database Management Systems,92,100,Present,Clean,92.0,Pass
+STU1035,Linear Algebra & Statistics,80,100,Present,Clean,80.0,Pass
+STU1035,Machine Learning,81,100,Present,Clean,81.0,Pass
+STU1035,Operating Systems,77,100,Present,Clean,77.0,Pass
+STU1035,Python Programming,84,100,Present,Clean,84.0,Pass
+STU1036,Data Structures & Algorithms,53,100,Present,Clean,53.0,Pass
+STU1036,Database Management Systems,78,100,Present,Clean,78.0,Pass
+STU1036,Linear Algebra & Statistics,76,100,Present,Clean,76.0,Pass
+STU1036,Machine Learning,61,100,Present,Imputed (Exam Status),61.0,Pass
+STU1036,Operating Systems,76,100,Present,Clean,76.0,Pass
+STU1036,Python Programming,74,100,Present,Clean,74.0,Pass
+STU1037,Data Structures & Algorithms,93,100,Present,Clean,93.0,Pass
+STU1037,Database Management Systems,100,100,Present,Clean,100.0,Pass
+STU1037,Linear Algebra & Statistics,90,100,Present,Clean,90.0,Pass
+STU1037,Machine Learning,94,100,Present,Clean,94.0,Pass
+STU1037,Operating Systems,100,100,Present,Clean,100.0,Pass
+STU1037,Python Programming,100,100,Present,Clean,100.0,Pass
+STU1038,Data Structures & Algorithms,70,100,Present,Clean,70.0,Pass
+STU1038,Database Management Systems,63,100,Present,Clean,63.0,Pass
+STU1038,Linear Algebra & Statistics,59,100,Present,Clean,59.0,Pass
+STU1038,Machine Learning,59,100,Present,Clean,59.0,Pass
+STU1038,Operating Systems,62,100,Present,Clean,62.0,Pass
+STU1038,Python Programming,73,100,Present,Clean,73.0,Pass
+STU1039,Data Structures & Algorithms,57,100,Present,Clean,57.0,Pass
+STU1039,Database Management Systems,73,100,Present,Clean,73.0,Pass
+STU1039,Linear Algebra & Statistics,67,100,Present,Clean,67.0,Pass
+STU1039,Machine Learning,59,100,Present,Clean,59.0,Pass
+STU1039,Operating Systems,71,100,Present,Clean,71.0,Pass
+STU1039,Python Programming,75,100,Present,Clean,75.0,Pass
+STU1040,Data Structures & Algorithms,55,100,Present,Clean,55.0,Pass
+STU1040,Database Management Systems,66,100,Present,Clean,66.0,Pass
+STU1040,Linear Algebra & Statistics,56,100,Present,Clean,56.0,Pass
+STU1040,Machine Learning,56,100,Present,Clean,56.0,Pass
+STU1040,Operating Systems,69,100,Present,Clean,69.0,Pass
+STU1040,Python Programming,75,100,Present,Clean,75.0,Pass
+STU1041,Data Structures & Algorithms,65,100,Present,Clean,65.0,Pass
+STU1041,Database Management Systems,65,100,Present,Clean,65.0,Pass
+STU1041,Linear Algebra & Statistics,59,100,Present,Clean,59.0,Pass
+STU1041,Machine Learning,72,100,Present,Clean,72.0,Pass
+STU1041,Operating Systems,61,100,Present,Clean,61.0,Pass
+STU1041,Python Programming,74,100,Present,Clean,74.0,Pass
+STU1042,Data Structures & Algorithms,44,100,Present,Clean,44.0,Pass
+STU1042,Database Management Systems,67,100,Present,Clean,67.0,Pass
+STU1042,Linear Algebra & Statistics,49,100,Present,Clean,49.0,Pass
+STU1042,Machine Learning,55,100,Present,Clean,55.0,Pass
+STU1042,Operating Systems,68,100,Present,Clean,68.0,Pass
+STU1042,Python Programming,46,100,Present,Clean,46.0,Pass
+STU1043,Data Structures & Algorithms,59,100,Present,Clean,59.0,Pass
+STU1043,Database Management Systems,63,100,Present,Clean,63.0,Pass
+STU1043,Linear Algebra & Statistics,55,100,Present,Clean,55.0,Pass
+STU1043,Machine Learning,49,100,Present,Clean,49.0,Pass
+STU1043,Operating Systems,61,100,Present,Clean,61.0,Pass
+STU1043,Python Programming,63,100,Present,Clean,63.0,Pass
+STU1044,Data Structures & Algorithms,96,100,Present,Clean,96.0,Pass
+STU1044,Database Management Systems,79,100,Present,Clean,79.0,Pass
+STU1044,Linear Algebra & Statistics,82,100,Present,Clean,82.0,Pass
+STU1044,Machine Learning,79,100,Present,Clean,79.0,Pass
+STU1044,Operating Systems,81,100,Present,Clean,81.0,Pass
+STU1044,Python Programming,100,100,Present,Clean,100.0,Pass
+STU1045,Data Structures & Algorithms,99,100,Present,Clean,99.0,Pass
+STU1045,Database Management Systems,100,100,Present,Clean,100.0,Pass
+STU1045,Linear Algebra & Statistics,98,100,Present,Clean,98.0,Pass
+STU1045,Machine Learning,100,100,Present,Clean,100.0,Pass
+STU1045,Operating Systems,97,100,Present,Clean,97.0,Pass
+STU1045,Python Programming,100,100,Present,Clean,100.0,Pass
+STU1046,Data Structures & Algorithms,79,100,Present,Clean,79.0,Pass
+STU1046,Database Management Systems,87,100,Present,Clean,87.0,Pass
+STU1046,Linear Algebra & Statistics,85,100,Present,Clean,85.0,Pass
+STU1046,Machine Learning,72,100,Present,Clean,72.0,Pass
+STU1046,Operating Systems,85,100,Present,Clean,85.0,Pass
+STU1046,Python Programming,88,100,Present,Clean,88.0,Pass
+STU1047,Data Structures & Algorithms,79,100,Present,Clean,79.0,Pass
+STU1047,Database Management Systems,93,100,Present,Clean,93.0,Pass
+STU1047,Linear Algebra & Statistics,99,100,Present,Clean,99.0,Pass
+STU1047,Machine Learning,77,100,Present,Clean,77.0,Pass
+STU1047,Operating Systems,100,100,Present,Clean,100.0,Pass
+STU1047,Python Programming,91,100,Present,Clean,91.0,Pass
+STU1048,Data Structures & Algorithms,94,100,Present,Clean,94.0,Pass
+STU1048,Database Management Systems,98,100,Present,Clean,98.0,Pass
+STU1048,Linear Algebra & Statistics,93,100,Present,Clean,93.0,Pass
+STU1048,Machine Learning,93,100,Present,Clean,93.0,Pass
+STU1048,Operating Systems,87,100,Present,Clean,87.0,Pass
+STU1048,Python Programming,92,100,Present,Clean,92.0,Pass
+STU1049,Data Structures & Algorithms,98,100,Present,Clean,98.0,Pass
+STU1049,Database Management Systems,100,100,Present,Clean,100.0,Pass
+STU1049,Linear Algebra & Statistics,98,100,Present,Clean,98.0,Pass
+STU1049,Machine Learning,100,100,Present,Clean,100.0,Pass
+STU1049,Operating Systems,96,100,Present,Clean,96.0,Pass
+STU1049,Python Programming,100,100,Present,Clean,100.0,Pass
+STU1050,Data Structures & Algorithms,73,100,Present,Clean,73.0,Pass
+STU1050,Database Management Systems,82,100,Present,Clean,82.0,Pass
+STU1050,Linear Algebra & Statistics,82,100,Present,Clean,82.0,Pass
+STU1050,Machine Learning,79,100,Present,Clean,79.0,Pass
+STU1050,Operating Systems,86,100,Present,Clean,86.0,Pass
+STU1050,Python Programming,70,100,Present,Clean,70.0,Pass
+STU1051,Data Structures & Algorithms,36,100,Present,Clean,36.0,Fail
+STU1051,Database Management Systems,35,100,Present,Clean,35.0,Fail
+STU1051,Linear Algebra & Statistics,36,100,Present,Clean,36.0,Fail
+STU1051,Machine Learning,22,100,Present,Clean,22.0,Fail
+STU1051,Operating Systems,31,100,Present,Clean,31.0,Fail
+STU1051,Python Programming,37,100,Present,Clean,37.0,Fail
+STU1052,Data Structures & Algorithms,32,100,Present,Clean,32.0,Fail
+STU1052,Database Management Systems,37,100,Present,Clean,37.0,Fail
+STU1052,Linear Algebra & Statistics,33,100,Present,Clean,33.0,Fail
+STU1052,Machine Learning,36,100,Present,Clean,36.0,Fail
+STU1052,Operating Systems,42,100,Present,Clean,42.0,Pass
+STU1052,Python Programming,45,100,Present,Clean,45.0,Pass
+STU1053,Data Structures & Algorithms,67,100,Present,Repaired (Out-of-Range Marks),67.0,Pass
+STU1053,Database Management Systems,71,100,Present,Clean,71.0,Pass
+STU1053,Linear Algebra & Statistics,56,100,Present,Clean,56.0,Pass
+STU1053,Machine Learning,62,100,Present,Clean,62.0,Pass
+STU1053,Operating Systems,61,100,Present,Clean,61.0,Pass
+STU1053,Python Programming,85,100,Present,Clean,85.0,Pass
+STU1054,Data Structures & Algorithms,45,100,Present,Clean,45.0,Pass
+STU1054,Database Management Systems,23,100,Present,Clean,23.0,Fail
+STU1054,Linear Algebra & Statistics,28,100,Present,Clean,28.0,Fail
+STU1054,Machine Learning,44,100,Present,Clean,44.0,Pass
+STU1054,Operating Systems,37,100,Present,Clean,37.0,Fail
+STU1054,Python Programming,45,100,Present,Clean,45.0,Pass
+STU1055,Data Structures & Algorithms,44,100,Present,Clean,44.0,Pass
+STU1055,Database Management Systems,49,100,Present,Clean,49.0,Pass
+STU1055,Linear Algebra & Statistics,32,100,Present,Clean,32.0,Fail
+STU1055,Machine Learning,42,100,Present,Clean,42.0,Pass
+STU1055,Operating Systems,47,100,Present,Clean,47.0,Pass
+STU1055,Python Programming,37,100,Present,Clean,37.0,Fail
+STU1056,Data Structures & Algorithms,44,100,Present,Clean,44.0,Pass
+STU1056,Database Management Systems,49,100,Present,Clean,49.0,Pass
+STU1056,Linear Algebra & Statistics,37,100,Present,Clean,37.0,Fail
+STU1056,Machine Learning,60,100,Present,Clean,60.0,Pass
+STU1056,Operating Systems,39,100,Present,Clean,39.0,Fail
+STU1056,Python Programming,41,100,Present,Clean,41.0,Pass
+STU1057,Data Structures & Algorithms,75,100,Present,Clean,75.0,Pass
+STU1057,Database Management Systems,95,100,Present,Clean,95.0,Pass
+STU1057,Linear Algebra & Statistics,93,100,Present,Clean,93.0,Pass
+STU1057,Machine Learning,89,100,Present,Clean,89.0,Pass
+STU1057,Operating Systems,86,100,Present,Clean,86.0,Pass
+STU1057,Python Programming,98,100,Present,Clean,98.0,Pass
+STU1058,Data Structures & Algorithms,82,100,Present,Clean,82.0,Pass
+STU1058,Database Management Systems,95,100,Present,Clean,95.0,Pass
+STU1058,Linear Algebra & Statistics,81,100,Present,Clean,81.0,Pass
+STU1058,Machine Learning,81,100,Present,Clean,81.0,Pass
+STU1058,Operating Systems,88,100,Present,Clean,88.0,Pass
+STU1058,Python Programming,83,100,Present,Clean,83.0,Pass
+STU1059,Data Structures & Algorithms,88,100,Present,Clean,88.0,Pass
+STU1059,Database Management Systems,82,100,Present,Clean,82.0,Pass
+STU1059,Linear Algebra & Statistics,88,100,Present,Clean,88.0,Pass
+STU1059,Machine Learning,90,100,Present,Clean,90.0,Pass
+STU1059,Operating Systems,92,100,Present,Clean,92.0,Pass
+STU1059,Python Programming,83,100,Present,Clean,83.0,Pass
+STU1060,Data Structures & Algorithms,47,100,Present,Clean,47.0,Pass
+STU1060,Database Management Systems,43,100,Present,Clean,43.0,Pass
+STU1060,Linear Algebra & Statistics,54,100,Present,Clean,54.0,Pass
+STU1060,Machine Learning,39,100,Present,Clean,39.0,Fail
+STU1060,Operating Systems,46,100,Present,Clean,46.0,Pass
+STU1060,Python Programming,45,100,Present,Clean,45.0,Pass
+STU1061,Data Structures & Algorithms,76,100,Present,Clean,76.0,Pass
+STU1061,Database Management Systems,81,100,Present,Clean,81.0,Pass
+STU1061,Linear Algebra & Statistics,86,100,Present,Clean,86.0,Pass
+STU1061,Machine Learning,76,100,Present,Clean,76.0,Pass
+STU1061,Operating Systems,78,100,Present,Clean,78.0,Pass
+STU1061,Python Programming,86,100,Present,Clean,86.0,Pass
+STU1062,Data Structures & Algorithms,61,100,Present,Clean,61.0,Pass
+STU1062,Database Management Systems,57,100,Present,Clean,57.0,Pass
+STU1062,Linear Algebra & Statistics,47,100,Present,Clean,47.0,Pass
+STU1062,Machine Learning,54,100,Present,Clean,54.0,Pass
+STU1062,Operating Systems,68,100,Present,Clean,68.0,Pass
+STU1062,Python Programming,57,100,Present,Clean,57.0,Pass
+STU1063,Data Structures & Algorithms,42,100,Present,Clean,42.0,Pass
+STU1063,Database Management Systems,43,100,Present,Clean,43.0,Pass
+STU1063,Linear Algebra & Statistics,30,100,Present,Clean,30.0,Fail
+STU1063,Machine Learning,29,100,Present,Clean,29.0,Fail
+STU1063,Operating Systems,48,100,Present,Clean,48.0,Pass
+STU1063,Python Programming,38,100,Present,Clean,38.0,Fail
+STU1064,Data Structures & Algorithms,81,100,Present,Clean,81.0,Pass
+STU1064,Database Management Systems,86,100,Present,Clean,86.0,Pass
+STU1064,Linear Algebra & Statistics,85,100,Present,Clean,85.0,Pass
+STU1064,Machine Learning,79,100,Present,Clean,79.0,Pass
+STU1064,Operating Systems,85,100,Present,Clean,85.0,Pass
+STU1064,Python Programming,100,100,Present,Clean,100.0,Pass
+STU1065,Data Structures & Algorithms,93,100,Present,Clean,93.0,Pass
+STU1065,Database Management Systems,100,100,Present,Clean,100.0,Pass
+STU1065,Linear Algebra & Statistics,82,100,Present,Clean,82.0,Pass
+STU1065,Machine Learning,98,100,Present,Clean,98.0,Pass
+STU1065,Operating Systems,93,100,Present,Clean,93.0,Pass
+STU1065,Python Programming,98,100,Present,Clean,98.0,Pass
+STU1066,Data Structures & Algorithms,88,100,Present,Clean,88.0,Pass
+STU1066,Database Management Systems,95,100,Present,Clean,95.0,Pass
+STU1066,Linear Algebra & Statistics,85,100,Present,Clean,85.0,Pass
+STU1066,Machine Learning,93,100,Present,Clean,93.0,Pass
+STU1066,Operating Systems,93,100,Present,Clean,93.0,Pass
+STU1066,Python Programming,100,100,Present,Clean,100.0,Pass
+STU1067,Data Structures & Algorithms,12,100,Present,Clean,12.0,Fail
+STU1067,Database Management Systems,22,100,Present,Clean,22.0,Fail
+STU1067,Linear Algebra & Statistics,12,100,Present,Clean,12.0,Fail
+STU1067,Machine Learning,12,100,Present,Clean,12.0,Fail
+STU1067,Operating Systems,27,100,Present,Clean,27.0,Fail
+STU1067,Python Programming,24,100,Present,Clean,24.0,Fail
+STU1068,Data Structures & Algorithms,58,100,Present,Clean,58.0,Pass
+STU1068,Database Management Systems,80,100,Present,Clean,80.0,Pass
+STU1068,Linear Algebra & Statistics,65,100,Present,Clean,65.0,Pass
+STU1068,Machine Learning,69,100,Present,Repaired (Invalid Max Marks),69.0,Pass
+STU1068,Operating Systems,69,100,Present,Clean,69.0,Pass
+STU1068,Python Programming,73,100,Present,Clean,73.0,Pass
+STU1069,Data Structures & Algorithms,29,100,Present,Clean,29.0,Fail
+STU1069,Database Management Systems,35,100,Present,Clean,35.0,Fail
+STU1069,Linear Algebra & Statistics,32,100,Present,Clean,32.0,Fail
+STU1069,Machine Learning,37,100,Present,Clean,37.0,Fail
+STU1069,Operating Systems,38,100,Present,Clean,38.0,Fail
+STU1069,Python Programming,35,100,Present,Clean,35.0,Fail
+STU1070,Data Structures & Algorithms,93,100,Present,Clean,93.0,Pass
+STU1070,Database Management Systems,87,100,Present,Clean,87.0,Pass
+STU1070,Linear Algebra & Statistics,81,100,Present,Clean,81.0,Pass
+STU1070,Machine Learning,89,100,Present,Clean,89.0,Pass
+STU1070,Operating Systems,96,100,Present,Clean,96.0,Pass
+STU1070,Python Programming,100,100,Present,Clean,100.0,Pass
+STU1071,Data Structures & Algorithms,67,100,Present,Clean,67.0,Pass
+STU1071,Database Management Systems,78,100,Present,Clean,78.0,Pass
+STU1071,Linear Algebra & Statistics,77,100,Present,Clean,77.0,Pass
+STU1071,Machine Learning,63,100,Present,Clean,63.0,Pass
+STU1071,Operating Systems,85,100,Present,Clean,85.0,Pass
+STU1071,Python Programming,76,100,Present,Clean,76.0,Pass
+STU1072,Data Structures & Algorithms,63,100,Present,Clean,63.0,Pass
+STU1072,Database Management Systems,73,100,Present,Clean,73.0,Pass
+STU1072,Linear Algebra & Statistics,69,100,Present,Clean,69.0,Pass
+STU1072,Machine Learning,66,100,Present,Clean,66.0,Pass
+STU1072,Operating Systems,66,100,Present,Clean,66.0,Pass
+STU1072,Python Programming,71,100,Present,Clean,71.0,Pass
+STU1073,Data Structures & Algorithms,68,100,Present,Clean,68.0,Pass
+STU1073,Database Management Systems,78,100,Present,Clean,78.0,Pass
+STU1073,Linear Algebra & Statistics,77,100,Present,Clean,77.0,Pass
+STU1073,Machine Learning,72,100,Present,Clean,72.0,Pass
+STU1073,Operating Systems,78,100,Present,Clean,78.0,Pass
+STU1073,Python Programming,82,100,Present,Clean,82.0,Pass
+STU1074,Data Structures & Algorithms,61,100,Present,Clean,61.0,Pass
+STU1074,Database Management Systems,60,100,Present,Clean,60.0,Pass
+STU1074,Linear Algebra & Statistics,60,100,Present,Clean,60.0,Pass
+STU1074,Machine Learning,52,100,Present,Clean,52.0,Pass
+STU1074,Operating Systems,63,100,Present,Clean,63.0,Pass
+STU1074,Python Programming,62,100,Present,Clean,62.0,Pass
+STU1075,Data Structures & Algorithms,85,100,Present,Clean,85.0,Pass
+STU1075,Database Management Systems,96,100,Present,Clean,96.0,Pass
+STU1075,Linear Algebra & Statistics,74,100,Present,Clean,74.0,Pass
+STU1075,Machine Learning,91,100,Present,Clean,91.0,Pass
+STU1075,Operating Systems,92,100,Present,Clean,92.0,Pass
+STU1075,Python Programming,81,100,Present,Clean,81.0,Pass
+STU1076,Data Structures & Algorithms,70,100,Present,Clean,70.0,Pass
+STU1076,Database Management Systems,76,100,Present,Clean,76.0,Pass
+STU1076,Linear Algebra & Statistics,75,100,Present,Clean,75.0,Pass
+STU1076,Machine Learning,76,100,Present,Clean,76.0,Pass
+STU1076,Operating Systems,85,100,Present,Clean,85.0,Pass
+STU1076,Python Programming,84,100,Present,Clean,84.0,Pass
+STU1077,Data Structures & Algorithms,73,100,Present,Clean,73.0,Pass
+STU1077,Database Management Systems,85,100,Present,Clean,85.0,Pass
+STU1077,Linear Algebra & Statistics,69,100,Present,Clean,69.0,Pass
+STU1077,Machine Learning,68,100,Present,Clean,68.0,Pass
+STU1077,Operating Systems,72,100,Present,Clean,72.0,Pass
+STU1077,Python Programming,85,100,Present,Clean,85.0,Pass
+STU1078,Data Structures & Algorithms,27,100,Present,Clean,27.0,Fail
+STU1078,Database Management Systems,24,100,Present,Clean,24.0,Fail
+STU1078,Linear Algebra & Statistics,43,100,Present,Clean,43.0,Pass
+STU1078,Machine Learning,31,100,Present,Clean,31.0,Fail
+STU1078,Operating Systems,22,100,Present,Clean,22.0,Fail
+STU1078,Python Programming,33,100,Present,Clean,33.0,Fail
+STU1079,Data Structures & Algorithms,97,100,Present,Clean,97.0,Pass
+STU1079,Database Management Systems,96,100,Present,Clean,96.0,Pass
+STU1079,Linear Algebra & Statistics,85,100,Present,Clean,85.0,Pass
+STU1079,Machine Learning,90,100,Present,Clean,90.0,Pass
+STU1079,Operating Systems,99,100,Present,Clean,99.0,Pass
+STU1079,Python Programming,94,100,Present,Clean,94.0,Pass
+STU1080,Data Structures & Algorithms,73,100,Present,Clean,73.0,Pass
+STU1080,Database Management Systems,89,100,Present,Clean,89.0,Pass
+STU1080,Linear Algebra & Statistics,68,100,Present,Clean,68.0,Pass
+STU1080,Machine Learning,79,100,Present,Clean,79.0,Pass
+STU1080,Operating Systems,77,100,Present,Clean,77.0,Pass
+STU1080,Python Programming,81,100,Present,Clean,81.0,Pass
+STU1081,Data Structures & Algorithms,48,100,Present,Clean,48.0,Pass
+STU1081,Database Management Systems,62,100,Present,Clean,62.0,Pass
+STU1081,Linear Algebra & Statistics,41,100,Present,Clean,41.0,Pass
+STU1081,Machine Learning,49,100,Present,Clean,49.0,Pass
+STU1081,Operating Systems,42,100,Present,Clean,42.0,Pass
+STU1081,Python Programming,42,100,Present,Clean,42.0,Pass
+STU1082,Data Structures & Algorithms,69,100,Present,Clean,69.0,Pass
+STU1082,Database Management Systems,61,100,Present,Clean,61.0,Pass
+STU1082,Linear Algebra & Statistics,64,100,Present,Clean,64.0,Pass
+STU1082,Machine Learning,63,100,Present,Clean,63.0,Pass
+STU1082,Operating Systems,65,100,Present,Clean,65.0,Pass
+STU1082,Python Programming,62,100,Present,Clean,62.0,Pass
+STU1083,Data Structures & Algorithms,70,100,Present,Clean,70.0,Pass
+STU1083,Database Management Systems,80,100,Present,Clean,80.0,Pass
+STU1083,Linear Algebra & Statistics,74,100,Present,Clean,74.0,Pass
+STU1083,Machine Learning,64,100,Present,Clean,64.0,Pass
+STU1083,Operating Systems,80,100,Present,Clean,80.0,Pass
+STU1083,Python Programming,85,100,Present,Clean,85.0,Pass
+STU1084,Data Structures & Algorithms,59,100,Present,Clean,59.0,Pass
+STU1084,Database Management Systems,66,100,Present,Clean,66.0,Pass
+STU1084,Linear Algebra & Statistics,64,100,Present,Clean,64.0,Pass
+STU1084,Machine Learning,73,100,Present,Clean,73.0,Pass
+STU1084,Operating Systems,81,100,Present,Clean,81.0,Pass
+STU1084,Python Programming,80,100,Present,Clean,80.0,Pass
+STU1085,Data Structures & Algorithms,66,100,Present,Clean,66.0,Pass
+STU1085,Database Management Systems,69,100,Present,Clean,69.0,Pass
+STU1085,Linear Algebra & Statistics,74,100,Present,Clean,74.0,Pass
+STU1085,Machine Learning,59,100,Present,Clean,59.0,Pass
+STU1085,Operating Systems,67,100,Present,Clean,67.0,Pass
+STU1085,Python Programming,73,100,Present,Clean,73.0,Pass
+STU1086,Data Structures & Algorithms,65,100,Present,Clean,65.0,Pass
+STU1086,Database Management Systems,67,100,Present,Clean,67.0,Pass
+STU1086,Linear Algebra & Statistics,65,100,Present,Clean,65.0,Pass
+STU1086,Machine Learning,68,100,Present,Clean,68.0,Pass
+STU1086,Operating Systems,82,100,Present,Clean,82.0,Pass
+STU1086,Python Programming,72,100,Present,Clean,72.0,Pass
+STU1087,Data Structures & Algorithms,78,100,Present,Clean,78.0,Pass
+STU1087,Database Management Systems,73,100,Present,Clean,73.0,Pass
+STU1087,Linear Algebra & Statistics,69,100,Present,Clean,69.0,Pass
+STU1087,Machine Learning,65,100,Present,Clean,65.0,Pass
+STU1087,Operating Systems,82,100,Present,Clean,82.0,Pass
+STU1087,Python Programming,73,100,Present,Clean,73.0,Pass
+STU1088,Data Structures & Algorithms,68,100,Present,Clean,68.0,Pass
+STU1088,Database Management Systems,98,100,Present,Clean,98.0,Pass
+STU1088,Linear Algebra & Statistics,79,100,Present,Clean,79.0,Pass
+STU1088,Machine Learning,83,100,Present,Clean,83.0,Pass
+STU1088,Operating Systems,86,100,Present,Clean,86.0,Pass
+STU1088,Python Programming,74,100,Present,Clean,74.0,Pass
+STU1089,Data Structures & Algorithms,90,100,Present,Clean,90.0,Pass
+STU1089,Database Management Systems,96,100,Present,Clean,96.0,Pass
+STU1089,Linear Algebra & Statistics,86,100,Present,Clean,86.0,Pass
+STU1089,Machine Learning,92,100,Present,Clean,92.0,Pass
+STU1089,Operating Systems,84,100,Present,Clean,84.0,Pass
+STU1089,Python Programming,92,100,Present,Clean,92.0,Pass
+STU1090,Data Structures & Algorithms,56,100,Present,Clean,56.0,Pass
+STU1090,Database Management Systems,53,100,Present,Clean,53.0,Pass
+STU1090,Linear Algebra & Statistics,62,100,Present,Clean,62.0,Pass
+STU1090,Machine Learning,75,100,Present,Clean,75.0,Pass
+STU1090,Operating Systems,67,100,Present,Clean,67.0,Pass
+STU1090,Python Programming,62,100,Present,Clean,62.0,Pass
+STU1091,Data Structures & Algorithms,53,100,Present,Clean,53.0,Pass
+STU1091,Database Management Systems,72,100,Present,Clean,72.0,Pass
+STU1091,Linear Algebra & Statistics,49,100,Present,Clean,49.0,Pass
+STU1091,Machine Learning,73,100,Present,Clean,73.0,Pass
+STU1091,Operating Systems,47,100,Present,Clean,47.0,Pass
+STU1091,Python Programming,60,100,Present,Clean,60.0,Pass
+STU1092,Data Structures & Algorithms,82,100,Present,Clean,82.0,Pass
+STU1092,Database Management Systems,81,100,Present,Clean,81.0,Pass
+STU1092,Linear Algebra & Statistics,84,100,Present,Clean,84.0,Pass
+STU1092,Machine Learning,71,100,Present,Clean,71.0,Pass
+STU1092,Operating Systems,76,100,Present,Clean,76.0,Pass
+STU1092,Python Programming,89,100,Present,Clean,89.0,Pass
+STU1093,Data Structures & Algorithms,72,100,Present,Clean,72.0,Pass
+STU1093,Database Management Systems,67,100,Present,Clean,67.0,Pass
+STU1093,Linear Algebra & Statistics,75,100,Present,Clean,75.0,Pass
+STU1093,Machine Learning,72,100,Present,Clean,72.0,Pass
+STU1093,Operating Systems,74,100,Present,Clean,74.0,Pass
+STU1093,Python Programming,76,100,Present,Clean,76.0,Pass
+STU1094,Data Structures & Algorithms,55,100,Present,Clean,55.0,Pass
+STU1094,Database Management Systems,81,100,Present,Clean,81.0,Pass
+STU1094,Linear Algebra & Statistics,58,100,Present,Clean,58.0,Pass
+STU1094,Machine Learning,69,100,Present,Clean,69.0,Pass
+STU1094,Operating Systems,77,100,Present,Clean,77.0,Pass
+STU1094,Python Programming,83,100,Present,Clean,83.0,Pass
+STU1095,Data Structures & Algorithms,75,100,Present,Clean,75.0,Pass
+STU1095,Database Management Systems,85,100,Present,Clean,85.0,Pass
+STU1095,Linear Algebra & Statistics,76,100,Present,Clean,76.0,Pass
+STU1095,Machine Learning,84,100,Present,Clean,84.0,Pass
+STU1095,Operating Systems,78,100,Present,Clean,78.0,Pass
+STU1095,Python Programming,83,100,Present,Clean,83.0,Pass
+STU1096,Data Structures & Algorithms,53,100,Present,Clean,53.0,Pass
+STU1096,Database Management Systems,74,100,Present,Clean,74.0,Pass
+STU1096,Linear Algebra & Statistics,62,100,Present,Clean,62.0,Pass
+STU1096,Machine Learning,68,100,Present,Clean,68.0,Pass
+STU1096,Operating Systems,63,100,Present,Clean,63.0,Pass
+STU1096,Python Programming,73,100,Present,Clean,73.0,Pass
+STU1097,Data Structures & Algorithms,81,100,Present,Clean,81.0,Pass
+STU1097,Database Management Systems,90,100,Present,Clean,90.0,Pass
+STU1097,Linear Algebra & Statistics,71,100,Present,Clean,71.0,Pass
+STU1097,Machine Learning,77,100,Present,Clean,77.0,Pass
+STU1097,Operating Systems,84,100,Present,Clean,84.0,Pass
+STU1097,Python Programming,86,100,Present,Clean,86.0,Pass
+STU1098,Data Structures & Algorithms,60,100,Present,Clean,60.0,Pass
+STU1098,Database Management Systems,70,100,Present,Clean,70.0,Pass
+STU1098,Linear Algebra & Statistics,69,100,Present,Clean,69.0,Pass
+STU1098,Machine Learning,73,100,Present,Clean,73.0,Pass
+STU1098,Operating Systems,74,100,Present,Clean,74.0,Pass
+STU1098,Python Programming,68,100,Present,Clean,68.0,Pass
+STU1099,Data Structures & Algorithms,63,100,Present,Clean,63.0,Pass
+STU1099,Database Management Systems,85,100,Present,Clean,85.0,Pass
+STU1099,Linear Algebra & Statistics,81,100,Present,Clean,81.0,Pass
+STU1099,Machine Learning,75,100,Present,Clean,75.0,Pass
+STU1099,Operating Systems,70,100,Present,Clean,70.0,Pass
+STU1099,Python Programming,85,100,Present,Clean,85.0,Pass
+STU1100,Data Structures & Algorithms,64,100,Present,Clean,64.0,Pass
+STU1100,Database Management Systems,62,100,Present,Clean,62.0,Pass
+STU1100,Linear Algebra & Statistics,69,100,Present,Clean,69.0,Pass
+STU1100,Machine Learning,48,100,Present,Clean,48.0,Pass
+STU1100,Operating Systems,57,100,Present,Clean,57.0,Pass
+STU1100,Python Programming,55,100,Present,Clean,55.0,Pass
+STU1101,Data Structures & Algorithms,56,100,Present,Clean,56.0,Pass
+STU1101,Database Management Systems,64,100,Present,Clean,64.0,Pass
+STU1101,Linear Algebra & Statistics,66,100,Present,Clean,66.0,Pass
+STU1101,Machine Learning,65,100,Present,Clean,65.0,Pass
+STU1101,Operating Systems,64,100,Present,Clean,64.0,Pass
+STU1101,Python Programming,78,100,Present,Clean,78.0,Pass
+STU1102,Data Structures & Algorithms,87,100,Present,Clean,87.0,Pass
+STU1102,Database Management Systems,83,100,Present,Clean,83.0,Pass
+STU1102,Linear Algebra & Statistics,88,100,Present,Clean,88.0,Pass
+STU1102,Machine Learning,84,100,Present,Clean,84.0,Pass
+STU1102,Operating Systems,97,100,Present,Clean,97.0,Pass
+STU1102,Python Programming,95,100,Present,Clean,95.0,Pass
+STU1103,Data Structures & Algorithms,50,100,Present,Clean,50.0,Pass
+STU1103,Database Management Systems,46,100,Present,Clean,46.0,Pass
+STU1103,Linear Algebra & Statistics,43,100,Present,Clean,43.0,Pass
+STU1103,Machine Learning,37,100,Present,Clean,37.0,Fail
+STU1103,Operating Systems,43,100,Present,Clean,43.0,Pass
+STU1103,Python Programming,44,100,Present,Clean,44.0,Pass
+STU1104,Data Structures & Algorithms,32,100,Present,Clean,32.0,Fail
+STU1104,Database Management Systems,46,100,Present,Clean,46.0,Pass
+STU1104,Linear Algebra & Statistics,41,100,Present,Clean,41.0,Pass
+STU1104,Machine Learning,47,100,Present,Clean,47.0,Pass
+STU1104,Operating Systems,58,100,Present,Clean,58.0,Pass
+STU1104,Python Programming,49,100,Present,Clean,49.0,Pass
+STU1105,Data Structures & Algorithms,67,100,Present,Clean,67.0,Pass
+STU1105,Database Management Systems,53,100,Present,Clean,53.0,Pass
+STU1105,Linear Algebra & Statistics,53,100,Present,Clean,53.0,Pass
+STU1105,Machine Learning,61,100,Present,Clean,61.0,Pass
+STU1105,Operating Systems,62,100,Present,Clean,62.0,Pass
+STU1105,Python Programming,71,100,Present,Clean,71.0,Pass
+STU1106,Data Structures & Algorithms,81,100,Present,Clean,81.0,Pass
+STU1106,Database Management Systems,93,100,Present,Clean,93.0,Pass
+STU1106,Linear Algebra & Statistics,68,100,Present,Clean,68.0,Pass
+STU1106,Machine Learning,71,100,Present,Clean,71.0,Pass
+STU1106,Operating Systems,81,100,Present,Clean,81.0,Pass
+STU1106,Python Programming,96,100,Present,Clean,96.0,Pass
+STU1107,Data Structures & Algorithms,60,100,Present,Clean,60.0,Pass
+STU1107,Database Management Systems,68,100,Present,Clean,68.0,Pass
+STU1107,Linear Algebra & Statistics,62,100,Present,Clean,62.0,Pass
+STU1107,Machine Learning,51,100,Present,Clean,51.0,Pass
+STU1107,Operating Systems,74,100,Present,Clean,74.0,Pass
+STU1107,Python Programming,61,100,Present,Clean,61.0,Pass
+STU1108,Data Structures & Algorithms,72,100,Present,Clean,72.0,Pass
+STU1108,Database Management Systems,72,100,Present,Clean,72.0,Pass
+STU1108,Linear Algebra & Statistics,63,100,Present,Clean,63.0,Pass
+STU1108,Machine Learning,81,100,Present,Clean,81.0,Pass
+STU1108,Operating Systems,78,100,Present,Clean,78.0,Pass
+STU1108,Python Programming,76,100,Present,Clean,76.0,Pass
+STU1109,Data Structures & Algorithms,45,100,Present,Clean,45.0,Pass
+STU1109,Database Management Systems,62,100,Present,Clean,62.0,Pass
+STU1109,Linear Algebra & Statistics,58,100,Present,Clean,58.0,Pass
+STU1109,Machine Learning,52,100,Present,Clean,52.0,Pass
+STU1109,Operating Systems,58,100,Present,Clean,58.0,Pass
+STU1109,Python Programming,47,100,Present,Clean,47.0,Pass
+STU1110,Data Structures & Algorithms,65,100,Present,Clean,65.0,Pass
+STU1110,Database Management Systems,93,100,Present,Clean,93.0,Pass
+STU1110,Linear Algebra & Statistics,74,100,Present,Clean,74.0,Pass
+STU1110,Machine Learning,76,100,Present,Clean,76.0,Pass
+STU1110,Operating Systems,78,100,Present,Clean,78.0,Pass
+STU1110,Python Programming,76,100,Present,Clean,76.0,Pass
+STU1111,Data Structures & Algorithms,82,100,Present,Clean,82.0,Pass
+STU1111,Database Management Systems,83,100,Present,Clean,83.0,Pass
+STU1111,Linear Algebra & Statistics,82,100,Present,Clean,82.0,Pass
+STU1111,Machine Learning,86,100,Present,Clean,86.0,Pass
+STU1111,Operating Systems,91,100,Present,Clean,91.0,Pass
+STU1111,Python Programming,96,100,Present,Clean,96.0,Pass
+STU1112,Data Structures & Algorithms,53,100,Present,Clean,53.0,Pass
+STU1112,Database Management Systems,59,100,Present,Clean,59.0,Pass
+STU1112,Linear Algebra & Statistics,55,100,Present,Clean,55.0,Pass
+STU1112,Machine Learning,60,100,Present,Clean,60.0,Pass
+STU1112,Operating Systems,58,100,Present,Clean,58.0,Pass
+STU1112,Python Programming,60,100,Present,Clean,60.0,Pass
+STU1113,Data Structures & Algorithms,99,100,Present,Clean,99.0,Pass
+STU1113,Database Management Systems,98,100,Present,Clean,98.0,Pass
+STU1113,Linear Algebra & Statistics,99,100,Present,Clean,99.0,Pass
+STU1113,Machine Learning,89,100,Present,Clean,89.0,Pass
+STU1113,Operating Systems,100,100,Present,Clean,100.0,Pass
+STU1113,Python Programming,90,100,Present,Clean,90.0,Pass
+STU1114,Data Structures & Algorithms,46,100,Present,Clean,46.0,Pass
+STU1114,Database Management Systems,47,100,Present,Clean,47.0,Pass
+STU1114,Linear Algebra & Statistics,44,100,Present,Clean,44.0,Pass
+STU1114,Machine Learning,33,100,Present,Clean,33.0,Fail
+STU1114,Operating Systems,48,100,Present,Clean,48.0,Pass
+STU1114,Python Programming,52,100,Present,Clean,52.0,Pass
+STU1115,Data Structures & Algorithms,16,100,Present,Clean,16.0,Fail
+STU1115,Database Management Systems,19,100,Present,Clean,19.0,Fail
+STU1115,Linear Algebra & Statistics,24,100,Present,Clean,24.0,Fail
+STU1115,Machine Learning,14,100,Present,Clean,14.0,Fail
+STU1115,Operating Systems,12,100,Present,Clean,12.0,Fail
+STU1115,Python Programming,12,100,Present,Clean,12.0,Fail
+STU1116,Data Structures & Algorithms,42,100,Present,Clean,42.0,Pass
+STU1116,Database Management Systems,56,100,Present,Clean,56.0,Pass
+STU1116,Linear Algebra & Statistics,67,100,Present,Clean,67.0,Pass
+STU1116,Machine Learning,65,100,Present,Clean,65.0,Pass
+STU1116,Operating Systems,63,100,Present,Clean,63.0,Pass
+STU1116,Python Programming,65,100,Present,Clean,65.0,Pass
+STU1117,Data Structures & Algorithms,50,100,Present,Clean,50.0,Pass
+STU1117,Database Management Systems,57,100,Present,Clean,57.0,Pass
+STU1117,Linear Algebra & Statistics,51,100,Present,Clean,51.0,Pass
+STU1117,Machine Learning,63,100,Present,Clean,63.0,Pass
+STU1117,Operating Systems,63,100,Present,Clean,63.0,Pass
+STU1117,Python Programming,60,100,Present,Clean,60.0,Pass
+STU1118,Data Structures & Algorithms,27,100,Present,Clean,27.0,Fail
+STU1118,Database Management Systems,40,100,Present,Clean,40.0,Pass
+STU1118,Linear Algebra & Statistics,46,100,Present,Clean,46.0,Pass
+STU1118,Machine Learning,42,100,Present,Clean,42.0,Pass
+STU1118,Operating Systems,50,100,Present,Clean,50.0,Pass
+STU1118,Python Programming,59,100,Present,Clean,59.0,Pass
+STU1119,Data Structures & Algorithms,92,100,Present,Clean,92.0,Pass
+STU1119,Database Management Systems,99,100,Present,Clean,99.0,Pass
+STU1119,Linear Algebra & Statistics,97,100,Present,Clean,97.0,Pass
+STU1119,Machine Learning,100,100,Present,Clean,100.0,Pass
+STU1119,Operating Systems,100,100,Present,Clean,100.0,Pass
+STU1119,Python Programming,99,100,Present,Clean,99.0,Pass
+STU1120,Data Structures & Algorithms,66,100,Present,Clean,66.0,Pass
+STU1120,Database Management Systems,77,100,Present,Clean,77.0,Pass
+STU1120,Linear Algebra & Statistics,63,100,Present,Clean,63.0,Pass
+STU1120,Machine Learning,75,100,Present,Clean,75.0,Pass
+STU1120,Operating Systems,67,100,Present,Clean,67.0,Pass
+STU1120,Python Programming,80,100,Present,Clean,80.0,Pass

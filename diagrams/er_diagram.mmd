@@ -1,0 +1,57 @@
+erDiagram
+    STUDENTS ||--o{ MARKS : "scores_in"
+    STUDENTS ||--|| ATTENDANCE : "records"
+    STUDENTS ||--|| STUDENT_PERFORMANCE : "summarizes_to"
+
+    STUDENTS {
+        VARCHAR2 student_id PK
+        VARCHAR2 student_name
+        VARCHAR2 gender
+        VARCHAR2 class_name
+        NUMBER enrollment_year
+        TIMESTAMP created_at
+    }
+
+    MARKS {
+        NUMBER mark_id PK
+        VARCHAR2 student_id FK
+        VARCHAR2 subject_name
+        NUMBER marks_obtained
+        NUMBER maximum_marks
+        VARCHAR2 exam_status
+        VARCHAR2 data_quality_flag
+    }
+
+    ATTENDANCE {
+        NUMBER attendance_id PK
+        VARCHAR2 student_id FK
+        NUMBER total_working_days
+        NUMBER present_days
+        NUMBER absent_days
+        VARCHAR2 data_quality_flag
+    }
+
+    STUDENT_PERFORMANCE {
+        VARCHAR2 student_id PK,FK
+        VARCHAR2 student_name
+        VARCHAR2 class_name
+        NUMBER overall_percentage
+        NUMBER attendance_percentage
+        NUMBER failed_subjects
+        VARCHAR2 grade
+        VARCHAR2 pass_fail_status
+        NUMBER student_rank
+        NUMBER dense_rank
+        CHAR is_topper
+        CHAR is_low_attendance
+    }
+
+    DATA_QUALITY_LOG {
+        NUMBER log_id PK
+        VARCHAR2 dataset_name
+        VARCHAR2 record_key
+        VARCHAR2 issue_type
+        VARCHAR2 severity
+        VARCHAR2 original_value
+        VARCHAR2 action_taken
+    }

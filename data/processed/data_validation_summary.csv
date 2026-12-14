@@ -1,0 +1,4 @@
+table,raw_rows,duplicates_removed,missing_imputed,clean_rows,orphans_quarantined,invalid_values_repaired
+students.csv,123,3,3,120,0.0,0.0
+marks.csv,725,4,3,720,1.0,4.0
+attendance.csv,122,2,2,120,0.0,3.0

@@ -1,0 +1,9 @@
+flowchart LR
+    A["Raw CSV Sources\n(students, marks, attendance)"] --> B["Python ETL & Cleaning\n(Pandas, NumPy, Validation Log)"]
+    B --> C["Processed CSVs\n(data/processed/)"]
+    B --> D["Python Analytics & Charts\n(Matplotlib, Seaborn, Jupyter)"]
+    C --> E["Oracle Database 19c/21c\n(DDL, Inserts, PL/SQL, Views)"]
+    E --> F["Power BI Semantic Model\n(Star Schema & DAX Measures)"]
+    C --> F
+    F --> G["4-Page Interactive Dashboard\n(Overview, Academics, Attendance, Details)"]
+    D --> H["Reports & Submission Docs\n(Validation, Insights, B.Tech Report)"]

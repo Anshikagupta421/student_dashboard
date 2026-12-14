@@ -1,0 +1,161 @@
+// ============================================================================
+// File        : dax_measures.dax
+// Project     : Student Performance and Attendance Dashboard
+// Description : Complete DAX Measures for KPI Cards, Academic Analysis,
+//               Attendance Tracking, Rankings, and Conditional Formatting.
+// Usage       : Create a dedicated '_Measures' table in Power BI Desktop and
+//               paste each measure below.
+// ============================================================================
+
+// ----------------------------------------------------------------------------
+// 1. EXECUTIVE OVERVIEW KPIs
+// ----------------------------------------------------------------------------
+
+Total Students =
+DISTINCTCOUNT ( student_performance_summary[student_id] )
+
+Average Marks % =
+AVERAGE ( student_performance_summary[overall_percentage] )
+
+Average Attendance % =
+AVERAGE ( student_performance_summary[attendance_percentage] )
+
+Pass Count =
+CALCULATE (
+    DISTINCTCOUNT ( student_performance_summary[student_id] ),
+    student_performance_summary[pass_fail_status] = "Pass"
+)
+
+Fail Count =
+CALCULATE (
+    DISTINCTCOUNT ( student_performance_summary[student_id] ),
+    student_performance_summary[pass_fail_status] = "Fail"
+)
+
+Pass Percentage =
+DIVIDE ( [Pass Count], [Total Students], 0 )
+
+Number of Toppers =
+CALCULATE (
+    DISTINCTCOUNT ( student_performance_summary[student_id] ),
+    student_performance_summary[is_topper] = TRUE ()
+)
+
+Low Attendance Count =
+CALCULATE (
+    DISTINCTCOUNT ( student_performance_summary[student_id] ),
+    student_performance_summary[is_low_attendance] = TRUE ()
+)
+
+Low Attendance Share % =
+DIVIDE ( [Low Attendance Count], [Total Students], 0 )
+
+// ----------------------------------------------------------------------------
+// 2. ACADEMIC PERFORMANCE MEASURES
+// ----------------------------------------------------------------------------
+
+Subject Average Marks =
+AVERAGE ( marks_clean[marks_obtained] )
+
+Subject Pass Count =
+CALCULATE (
+    COUNTROWS ( marks_clean ),
+    marks_clean[subject_pass_status] = "Pass"
+)
+
+Subject Pass Rate % =
+DIVIDE ( [Subject Pass Count], COUNTROWS ( marks_clean ), 0 )
+
+Highest Subject Score =
+MAX ( marks_clean[marks_obtained] )
+
+Lowest Subject Score =
+MIN ( marks_clean[marks_obtained] )
+
+Total Failed Subjects =
+SUM ( student_performance_summary[failed_subjects] )
+
+Dynamic Student Rank =
+IF (
+    HASONEVALUE ( student_performance_summary[student_id] ),
+    RANKX (
+        ALLSELECTED ( student_performance_summary ),
+        CALCULATE ( AVERAGE ( student_performance_summary[overall_percentage] ) ),
+        ,
+        DESC,
+        SKIP
+    )
+)
+
+// ----------------------------------------------------------------------------
+// 3. ATTENDANCE ANALYSIS MEASURES
+// ----------------------------------------------------------------------------
+
+Total Present Days =
+SUM ( attendance_clean[present_days] )
+
+Total Working Days =
+SUM ( attendance_clean[total_working_days] )
+
+Weighted Attendance % =
+DIVIDE ( [Total Present Days], [Total Working Days], 0 )
+
+Avg Marks (Adequate Attendance >=75%) =
+CALCULATE (
+    [Average Marks %],
+    student_performance_summary[is_low_attendance] = FALSE ()
+)
+
+Avg Marks (Low Attendance <75%) =
+CALCULATE (
+    [Average Marks %],
+    student_performance_summary[is_low_attendance] = TRUE ()
+)
+
+Attendance Performance Gap (pp) =
+[Avg Marks (Adequate Attendance >=75%)] - [Avg Marks (Low Attendance <75%)]
+
+Pass Rate (Adequate Attendance >=75%) =
+CALCULATE (
+    [Pass Percentage],
+    student_performance_summary[is_low_attendance] = FALSE ()
+)
+
+Pass Rate (Low Attendance <75%) =
+CALCULATE (
+    [Pass Percentage],
+    student_performance_summary[is_low_attendance] = TRUE ()
+)
+
+// ----------------------------------------------------------------------------
+// 4. CONDITIONAL FORMATTING & TOOLTIP HELPERS
+// ----------------------------------------------------------------------------
+
+Attendance Risk Color =
+VAR AttPct = [Average Attendance %]
+RETURN
+SWITCH (
+    TRUE (),
+    AttPct < 60, "#E76F51",
+    AttPct < 75, "#F18F01",
+    "#2A9D8F"
+)
+
+Pass Fail Badge Color =
+IF (
+    SELECTEDVALUE ( student_performance_summary[pass_fail_status] ) = "Pass",
+    "#2A9D8F",
+    "#E76F51"
+)
+
+Student Tooltip Summary =
+VAR SName  = SELECTEDVALUE ( student_performance_summary[student_name], "Multiple" )
+VAR Marks  = FORMAT ( [Average Marks %], "0.0" ) & "%"
+VAR Att    = FORMAT ( [Average Attendance %], "0.0" ) & "%"
+VAR Grade  = SELECTEDVALUE ( student_performance_summary[grade], "-" )
+VAR SRank  = SELECTEDVALUE ( student_performance_summary[student_rank], BLANK () )
+VAR RankTx = IF ( ISBLANK ( SRank ), "Multiple", "#" & SRank )
+RETURN
+"Student: " & SName & UNICHAR(10) &
+"Marks: " & Marks & " | Attendance: " & Att & UNICHAR(10) &
+"Grade: " & Grade & " | Overall Rank: " & RankTx

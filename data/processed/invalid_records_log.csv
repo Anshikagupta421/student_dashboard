@@ -1,0 +1,26 @@
+dataset,record_key,issue_type,severity,original_value,action_taken
+students.csv,STU1003,Duplicate Record,Warning,"{'student_id': 'STU1003', 'student_name': 'Aditi Agarwal', 'gender': 'Female', 'class_name': 'CSE-DS-A', 'enrollment_year': 2023.0}",Removed duplicate student_id keeping first occurrence
+students.csv,STU1016,Duplicate Record,Warning,"{'student_id': 'STU1016', 'student_name': 'Kritika Kulkarni', 'gender': 'Female', 'class_name': 'CSE-CS-A', 'enrollment_year': 2023.0}",Removed duplicate student_id keeping first occurrence
+students.csv,STU1031,Duplicate Record,Warning,"{'student_id': 'STU1031', 'student_name': 'Kabir Malhotra', 'gender': 'Male', 'class_name': 'CSE-DS-A', 'enrollment_year': 2024.0}",Removed duplicate student_id keeping first occurrence
+students.csv,STU1005,Missing Value (gender),Minor,NULL/Blank,Imputed as 'Not Specified'
+students.csv,STU1053,Missing Value (gender),Minor,NULL/Blank,Imputed as 'Not Specified'
+students.csv,STU1020,Missing Value (enrollment_year),Minor,NULL,Imputed with dataset mode (2024)
+marks.csv,STU9999|Machine Learning,Referential Integrity Violation (Orphan student_id),Critical,"{'student_id': 'STU9999', 'subject_name': 'Machine Learning', 'marks_obtained': 78.0, 'maximum_marks': 100, 'exam_status': 'Present'}",Quarantined from marks_clean.csv and preserved in invalid_records_log.csv
+marks.csv,STU1001|Operating Systems,Duplicate Record,Warning,"{'student_id': 'STU1001', 'subject_name': 'Operating Systems', 'marks_obtained': 96.0, 'maximum_marks': 100, 'exam_status': 'Present'}","Removed duplicate (student_id, subject_name) keeping first record"
+marks.csv,STU1008|Python Programming,Duplicate Record,Warning,"{'student_id': 'STU1008', 'subject_name': 'Python Programming', 'marks_obtained': 55.0, 'maximum_marks': 100, 'exam_status': 'Present'}","Removed duplicate (student_id, subject_name) keeping first record"
+marks.csv,STU1021|Machine Learning,Duplicate Record,Warning,"{'student_id': 'STU1021', 'subject_name': 'Machine Learning', 'marks_obtained': 60.0, 'maximum_marks': 100, 'exam_status': 'Present'}","Removed duplicate (student_id, subject_name) keeping first record"
+marks.csv,STU1044|Python Programming,Duplicate Record,Warning,"{'student_id': 'STU1044', 'subject_name': 'Python Programming', 'marks_obtained': 100.0, 'maximum_marks': 100, 'exam_status': 'Present'}","Removed duplicate (student_id, subject_name) keeping first record"
+marks.csv,STU1068|Machine Learning,Invalid maximum_marks,Error,0,Replaced invalid maximum_marks with standard 100
+marks.csv,STU1036|Machine Learning,Missing Value (exam_status),Minor,NULL,Inferred exam_status as 'Present'
+marks.csv,STU1002|Linear Algebra & Statistics,Missing Value (marks_obtained),Warning,NULL,Imputed missing marks with subject median (69)
+marks.csv,STU1015|Database Management Systems,Missing Value (marks_obtained),Warning,NULL,Imputed missing marks with subject median (74)
+marks.csv,STU1005|Database Management Systems,Out-of-Range Marks,Error,112.0,Replaced out-of-range marks with subject median (74)
+marks.csv,STU1024|Python Programming,Out-of-Range Marks,Error,-8.0,Replaced out-of-range marks with subject median (76)
+marks.csv,STU1053|Data Structures & Algorithms,Out-of-Range Marks,Error,105.0,Replaced out-of-range marks with subject median (67)
+attendance.csv,STU1012,Duplicate Record,Warning,"{'student_id': 'STU1012', 'total_working_days': 180, 'present_days': 158.0, 'absent_days': 22.0}",Removed duplicate student_id keeping first occurrence
+attendance.csv,STU1078,Duplicate Record,Warning,"{'student_id': 'STU1078', 'total_working_days': 180, 'present_days': 121.0, 'absent_days': 59.0}",Removed duplicate student_id keeping first occurrence
+attendance.csv,STU1008,Missing Value (present_days),Minor,NULL,Recovered present_days = total_working_days - absent_days (99)
+attendance.csv,STU1015,Invalid Attendance Consistency/Bounds,Error,"total=180, present=195.0, absent=10.0",Repaired invalid counts using median attendance rate (152/180)
+attendance.csv,STU1034,Missing Value (absent_days),Minor,NULL,Recovered absent_days = total_working_days - present_days (11)
+attendance.csv,STU1062,Invalid Attendance Consistency/Bounds,Error,"total=180, present=150.0, absent=-5.0",Recomputed absent_days=30 so present + absent == 180
+attendance.csv,STU1093,Invalid Attendance Consistency/Bounds,Error,"total=180, present=140.0, absent=20.0",Recomputed absent_days=40 so present + absent == 180

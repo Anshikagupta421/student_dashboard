@@ -1,0 +1,9 @@
+flowchart TD
+    S1["1. Generate Synthetic Datasets (120 Students, 25 Anomalies)"] --> S2["2. Load Raw CSVs & Normalize Types"]
+    S2 --> S3["3. Referential Integrity & Deduplication Check"]
+    S3 --> S4["4. Missing Value Imputation & Range Validation"]
+    S4 --> S5["5. Log All Anomalies to invalid_records_log.csv"]
+    S5 --> S6["6. Compute %, Grades, Pass/Fail, Ranks, Toppers, Risk Flags"]
+    S6 --> S7["7. Export Clean CSVs + Generate Oracle SQL Inserts"]
+    S7 --> S8["8. Render 8 Analytical Charts + Executive Preview"]
+    S8 --> S9["9. Run Automated Unit Tests & Execute Notebook"]
